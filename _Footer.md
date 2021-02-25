@@ -1,1 +1,0 @@
-鼠须管所有版本安装包：https://dl.bintray.com/rime/squirrel/
