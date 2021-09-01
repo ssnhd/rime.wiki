@@ -7,6 +7,9 @@
 
 ## 更新日志
 
+#### 2021-08
+- 【增加】搜狗词库 `luna_pinyin.sogou.dict.yaml` 里增加【搜狗 sogou】
+
 #### 2021-07
 - 【增加】[综合词库](https://github.com/maomiui/rime/blob/master/%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6/luna_pinyin.zonghe.dict.yaml)增加三角叠字、左右叠字、四方叠字。例如：输入 `tututu` 输出 `垚`。
 
