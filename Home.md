@@ -7,6 +7,9 @@
 
 ## 更新日志
 
+#### 2021-09
+* 【增加】`default.custom.yaml` 里增加第二三候选快捷键（默认关闭）
+
 #### 2021-08
 - 【增加】搜狗词库 `luna_pinyin.sogou.dict.yaml` 里增加 `搜狗 sogou` 编码
 
