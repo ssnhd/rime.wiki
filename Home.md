@@ -14,7 +14,7 @@
 - 【增加】搜狗词库 `luna_pinyin.sogou.dict.yaml` 里增加 `搜狗 sogou` 编码
 
 #### 2021-07
-- 【增加】[综合词库](https://github.com/maomiui/rime/blob/master/%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6/luna_pinyin.zonghe.dict.yaml)增加三角叠字、左右叠字、四方叠字。例如：输入 `tututu` 输出 `垚`。
+- 【增加】[综合词库](https://github.com/qingmail/rime/blob/master/%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6/luna_pinyin.zonghe.dict.yaml)增加三角叠字、左右叠字、四方叠字。例如：输入 `tututu` 输出 `垚`。
 
 #### 2021-06
 - 【增加】`Tab` 键：默认设为拼音分词功能
@@ -32,12 +32,12 @@
 - 【修改】动态时间日期星期：编码 `sj → time`、`rq → date`、`xq → week`
 - 【修改】搜狗词库：编码更改为 `汉字 + 拼音`和繁体
 - 【增加】朙月拼音（繁体）输入方案
-- 【增加】[大写数字](#大写数字)输入方案
+- 【增加】大写数字输入方案
 - 【增加】Windows 10 皮肤
 - 【增加】英文词典：常用词
 - 【删除】自定义短语和英文词典：重复词条
-- 【修复】候选词：无法更改个数 [#22](https://github.com/maomiui/rime/issues/22)
-- 【增加】[回车清码](#回车清码)功能
+- 【修复】候选词：无法更改个数 [#22](https://github.com/qingmail/rime/issues/22)
+- 【增加】回车清码功能
 
 #### 2021-03
 
