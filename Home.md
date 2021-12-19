@@ -9,7 +9,7 @@
 
 #### 2021-12
 * 【增加】Emoji：对 ✓ ✅；正确 ✔️ ☑️
-* 【调整】朙月拼音简化字 `initial_quality: 0` 英文候选词默认为 `0` 首位
+* 【调整】朙月拼音 `initial_quality: -0.5` 英文候选词首位
 * 【删减】汉字 `luna_pinyin.dict.yaml` 精简至 8008 个
 * 【增加】加入常用词 `luna_pinyin.changyongci.dict.yaml` 和聊天词库 `luna_pinyin.chat.dict.yaml`，原综合词库合并到常用词库里。
 
