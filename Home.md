@@ -10,8 +10,7 @@
 #### 2021-12
 * 【增加】Emoji：对 ✓ ✅；正确 ✔️ ☑️
 * 【调整】朙月拼音 `initial_quality: -0.5` 英文候选词首位
-* 【删减】汉字 `luna_pinyin.dict.yaml` 精简至 8008 个
-* 【增加】常用词（原综合词库合并进来） `luna_pinyin.changyongci.dict.yaml`、聊天词 `luna_pinyin.chat.dict.yaml`、日本AV女优 `luna_pinyin.av.dict.yaml`
+* 【增加】常用词（原综合词库合并进来） `luna_pinyin.changyongci.dict.yaml`、聊天词 `luna_pinyin.chat.dict.yaml`、日本AV女优 `luna_pinyin.av.dict.yaml`、中英混合 `luna_pinyin.cn_en.dict.yaml`、用户积累 `luna_pinyin.user.dict`
 
 
 #### 2021-09
