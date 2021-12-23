@@ -11,7 +11,8 @@
 * 【增加】Emoji：对 ✓ ✅；正确 ✔️ ☑️
 * 【调整】朙月拼音 `initial_quality: -0.5` 英文候选词首位
 * 【增加】常用词（原综合词库合并进来） `luna_pinyin.changyongci.dict.yaml`、聊天词 `luna_pinyin.chat.dict.yaml`、日本AV女优 `luna_pinyin.av.dict.yaml`、用户积累 `luna_pinyin.user.dict`
-
+* 【增加】默认皮肤 qianlan（浅兰）
+* 【调整】将 `特定程序开启关闭中文输入和中文状态输出英文标点` 代码移到全局设置（default.custom.yaml）
 
 #### 2021-09
 * 【增加】`default.custom.yaml` 里增加第二三候选快捷键（默认关闭）
