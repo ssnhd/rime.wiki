@@ -9,7 +9,7 @@
 
 #### 2021-12
 * 【增加】Emoji：对 ✓ ✅，正确 ✔️ ☑️
-* 【调整】朙月拼音 `initial_quality: -0.5` 英文候选词首位
+* 【调整】朙月拼音：`initial_quality: -0.5` 英文候选词首位
 * 【增加】朙月拼音：常用词（原综合词库合并进来） `luna_pinyin.changyongci.dict.yaml`
 * 【增加】朙月拼音：聊天词 `luna_pinyin.chat.dict.yaml`
 * 【增加】朙月拼音：日本AV女优 `luna_pinyin.av.dict.yaml`
