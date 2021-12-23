@@ -14,7 +14,7 @@
 * 【增加】朙月拼音：聊天词 `luna_pinyin.chat.dict.yaml`
 * 【增加】朙月拼音：日本AV女优 `luna_pinyin.av.dict.yaml`
 * 【增加】朙月拼音：用户积累 `luna_pinyin.user.dict.yaml`
-* 【增加】默认皮肤 qianlan（浅蓝）
+* 【增加】皮肤：默认为 `qianlan`（浅蓝）
 
 #### 2021-09
 * 【增加】`default.custom.yaml` 里增加第二三候选快捷键（默认关闭）
