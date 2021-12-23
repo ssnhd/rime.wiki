@@ -10,7 +10,10 @@
 #### 2021-12
 * 【增加】Emoji：对 ✓ ✅，正确 ✔️ ☑️
 * 【调整】朙月拼音 `initial_quality: -0.5` 英文候选词首位
-* 【增加】朙月拼音：增加常用词（原综合词库合并进来） `luna_pinyin.changyongci.dict.yaml`、聊天词 `luna_pinyin.chat.dict.yaml`、日本AV女优 `luna_pinyin.av.dict.yaml`、用户积累 `luna_pinyin.user.dict.yaml`
+* 【增加】朙月拼音：增加常用词（原综合词库合并进来） `luna_pinyin.changyongci.dict.yaml`
+* 【增加】朙月拼音：增加聊天词 `luna_pinyin.chat.dict.yaml`
+* 【增加】朙月拼音：增加日本AV女优 `luna_pinyin.av.dict.yaml`
+* 【增加】朙月拼音：增加用户积累 `luna_pinyin.user.dict.yaml`
 * 【增加】默认皮肤 qianlan（浅蓝）
 
 #### 2021-09
