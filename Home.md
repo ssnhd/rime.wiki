@@ -15,6 +15,7 @@
 * 【增加】朙月拼音：日本AV女优 `luna_pinyin.av.dict.yaml`
 * 【增加】朙月拼音：用户积累 `luna_pinyin.user.dict.yaml`
 * 【增加】皮肤：默认为 `qianlan`（浅蓝）
+* 【增加】默认英文输入：腾讯柠檬、Xcode、App Cleaner & Uninstaller，代码在 `squirrel.custom.yaml`
 
 #### 2021-09
 * 【增加】`default.custom.yaml` 里增加第二三候选快捷键（默认关闭）
