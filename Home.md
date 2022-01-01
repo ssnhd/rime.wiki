@@ -6,6 +6,10 @@
 * 西米在线配色：https://gjrobert.github.io/Rime-See-Me-squirrel/
 
 ## 更新日志
+### 2022-1
+* 【增加】聊天词库增加词条，代码在 `luna_pinyin.chat.dict.yaml`
+* 【删除】朙月拼音 `【 】` 符号删除候选项 `「」,〔〕,[]`，代码在 `luna_pinyin_simp.custom.yaml`
+* 【关闭】朙月拼音关闭所有模糊音，代码在 `luna_pinyin_simp.custom.yaml`
 
 #### 2021-12
 * 【调整】朙月拼音：英文候选词位置 `initial_quality: -0.5`
