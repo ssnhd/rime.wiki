@@ -1,5 +1,6 @@
 * 帮助文档：https://rime.im/docs/
-* 皮肤效果：https://github.com/qingmail/rime-pifu
+* 皮肤：https://github.com/xhql/rime-rime-skin
+* 皮肤：https://gist.github.com/lotem/2290714
 * 快捷键：https://github.com/rime/rime-prelude/blob/master/key_bindings.yaml
 * opencc Emoji：https://github.com/rime/rime-emoji
 * 皮肤模拟器：https://zhuanlan.zhihu.com/p/260264590
