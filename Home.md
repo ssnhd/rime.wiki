@@ -10,6 +10,7 @@
 #### 2022-1
 * 【增加】聊天词库增加词条，代码在 `luna_pinyin.chat.dict.yaml`
 * 【删除】朙月拼音 `【 】` 符号删除候选项 `「」,〔〕,[]`，代码在 `luna_pinyin_simp.custom.yaml`
+* 【增加】新皮肤：代码在 `squirrel.custom.yaml`
 
 #### 2021-12
 * 【调整】朙月拼音：英文候选词位置 `initial_quality: -0.5`
