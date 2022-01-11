@@ -10,7 +10,7 @@
 * 【增加】聊天词：代码在 `luna_pinyin.chat.dict.yaml`
 * 【删除】朙月拼音：删除 `【 】` 候选项 ~「」,〔〕,[]~，代码在 `luna_pinyin_simp.custom.yaml`
 * 【增加】皮肤：代码在 `squirrel.custom.yaml`
-* 【增加】Emoji：添加 `日 🌞 ☀️`，`圣诞 🎄`，代码在 `emoji_word.txt`
+* 【增加】Emoji：`日 🌞 ☀️`、`圣诞 🎄`，代码在 `emoji_word.txt`
 
 #### 2021-12
 * 【调整】朙月拼音：英文候选词位置 `initial_quality: -0.5`
