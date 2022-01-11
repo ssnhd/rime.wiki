@@ -6,6 +6,9 @@
 * 西米在线配色：https://gjrobert.github.io/Rime-See-Me-squirrel/
 
 ## 更新日志
+
+配置文件升级最简单的方法是下载对应文件覆盖您的，重新部署即可。
+
 #### 2022-1
 * 【增加】聊天词：代码在 `luna_pinyin.chat.dict.yaml`
 * 【删除】朙月拼音：删除 `【 】` 候选项 ~「」,〔〕,[]~，代码在 `luna_pinyin_simp.custom.yaml`
