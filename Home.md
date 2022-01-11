@@ -14,7 +14,7 @@
 
 #### 2021-12
 * 【调整】朙月拼音：英文候选词位置 `initial_quality: -0.5`
-* 【增加】Emoji：对 ✓ ✅，正确 ✔️ ☑️
+* 【增加】Emoji：`对 ✓ ✅`，`正确 ✔️ ☑️`
 * 【增加】朙月拼音：8 万条聊天词 `luna_pinyin.chat.dict.yaml`
 * 【增加】朙月拼音：日本AV女优 `luna_pinyin.av.dict.yaml`
 * 【增加】皮肤：默认为 `qianlan`（浅蓝），代码在 `squirrel.custom.yaml`
