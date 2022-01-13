@@ -12,7 +12,7 @@
 #### 2022-1
 * 【增加】聊天词：代码在 `luna_pinyin.chat.dict.yaml`
 * 【删除】朙月拼音：删除 `【 】` 候选项 ~「」,〔〕,[]~，代码在 `luna_pinyin_simp.custom.yaml`
-* 【增加】皮肤：代码在 `squirrel.custom.yaml`
+* 【增加】皮肤：Mac橙、Mac绿等，并增加行间距设置（适用于竖排），代码在 `squirrel.custom.yaml`
 * 【增加】Emoji：`日 🌞 ☀️`、`圣诞 🎄`、`美利坚 🇺🇸`、`老美 🇺🇸`、`国旗 🇨🇳`，代码在 `emoji_word.txt`
 
 #### 2021-12
