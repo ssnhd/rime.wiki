@@ -10,11 +10,12 @@
 #### 配置文件升级最简单的方法是下载对应文件覆盖您的，重新部署即可。
 
 #### 2022-1
-* 【增加】聊天词：代码在 `luna_pinyin.chat.dict.yaml`
-* 【删除】朙月拼音：删除 `【 】` 候选项 ~「」,〔〕,[]~，代码在 `luna_pinyin_simp.custom.yaml`
-* 【增加】皮肤：Mac橙、Mac绿等，并增加行间距设置（适用于竖排），代码在 `squirrel.custom.yaml`
-* 【增加】Emoji：`日 🌞 ☀️`、`圣诞 🎄`、`美利坚 🇺🇸`、`老美 🇺🇸`、`国旗 🇨🇳`，代码在 `emoji_word.txt`
-* 【修改】动态日期时间星期编码 `日期=rq`、`时间=sj`、`星期=xq`，双拼用户建议改为不冲突编码，代码在 `rime.lua`
+* 【增加】聊天词
+* 【删除】朙月拼音：删除 `【 】` 候选项 ~「」,〔〕,[]~
+* 【增加】皮肤
+* 【增加】Emoji：`日 🌞 ☀️`、`圣诞 🎄`、`美利坚 🇺🇸`、`老美 🇺🇸`、`国旗 🇨🇳`
+* 【修改】动态日期时间星期编码 `rq`、`sj`、`xq`
+* 【增加】英文词库
 
 #### 2021-12
 * 【调整】朙月拼音：英文候选词位置 `initial_quality: -0.5`
@@ -22,7 +23,7 @@
 * 【增加】朙月拼音：8 万条聊天词 `luna_pinyin.chat.dict.yaml`
 * 【增加】朙月拼音：日本AV女优 `luna_pinyin.av.dict.yaml`
 * 【增加】皮肤：默认为 `qianlan`（浅蓝），代码在 `squirrel.custom.yaml`
-* 【增加】默认英文输入：腾讯柠檬、Xcode、App Cleaner & Uninstaller，代码在 `squirrel.custom.yaml`
+* 【增加】默认英文输入：腾讯柠檬、Xcode、App Cleaner & Uninstaller
 
 #### 2021-09
 * 【增加】`default.custom.yaml` 里增加第二三候选快捷键（默认关闭）
