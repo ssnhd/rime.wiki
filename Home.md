@@ -20,7 +20,7 @@
 * 【调整】英文候选词位置 `initial_quality: -0.5`
 * 【增加】Emoji：`对 ✓ ✅`，`正确 ✔️ ☑️`
 * 【增加】聊天词库 `luna_pinyin.chat.dict.yaml`，日本AV女优词库 `luna_pinyin.av.dict.yaml`
-* 【增加】皮肤默认为 `米兰/milan`
+* 【增加】皮肤
 * 【增加】默认英文输入程序：腾讯柠檬、Xcode、App Cleaner & Uninstaller
 
 #### 2021-09
