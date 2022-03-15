@@ -1,9 +1,7 @@
 皮肤生成：[点击这里](https://github.com/LEOYoon-Tsaw/Squirrel-Designer)\
 西米配色：[点击这里](https://gjrobert.github.io/Rime-See-Me-squirrel/)
 
-## 更新日志
-
-### 下载对应文件覆盖，重新部署即可。
+## 更新日志（下载对应文件覆盖，重新部署即可）
 
 #### 2022-3
 - 【增加】聊天词
